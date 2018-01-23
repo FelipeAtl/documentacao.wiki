@@ -1,0 +1,3 @@
+# **Atlanta Sistemas**
+
+Estamos buscando as melhores formas de se documentar as alterações que são feitas no sistema, uma delas, é o uso do Media Wiki. Com ele, será possível consultar um formulário em específico ou então a alteração feita na versão desejada. Para obter as alterações feitas em uma versão específica, utilize o menu lateral esquerdo, no item "Mudanças Recentes", lá, são encontradas todas as mudanças que estão sendo feitas na Wikia, como estamos em construção, haverá muitas mudanças, então, para encontrar as mudanças relativas a uma versão específica, utilize a busca por etiquetas e digite nela, o número da versão.
